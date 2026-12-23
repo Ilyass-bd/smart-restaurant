@@ -1,0 +1,360 @@
+{
+  "name": "Snack Lmenzeh",
+  "logo": "logo.svg",
+  "phone": "+212 5 00 00 00 00",
+  "address": {
+    "fr": "7 rue Exemple, Casablanca",
+    "en": "7 Example Street, Casablanca",
+    "ar": "7 زنقة المثال، الدار البيضاء"
+  },
+  "hours": {
+    "open": "09:00",
+    "close": "02:00"
+  },
+  "delivery": {
+    "fee": 10,
+    "freeFrom": 100
+  },
+  "tables": 12,
+  "colors": {
+    "bg": "#0f1b3d",
+    "ink": "#f3f6ff",
+    "muted": "#b4bfdd",
+    "card": "#1c2b57",
+    "accent": "#ffab1f",
+    "accentInk": "#1f1200",
+    "price": "#ffc454",
+    "open": "#7df0c8",
+    "closed": "#ffb4a8",
+    "c1": "#d18a00",
+    "c2": "#139e7e",
+    "c3": "#8a72ee",
+    "c4": "#e0548c",
+    "onFill": "#0b1020",
+    "banner": "#2b4191",
+    "bannerEnd": "#4560c4",
+    "bannerInk": "#ffffff"
+  },
+  "featured": "menu-soir",
+  "categories": [
+    "sandwich",
+    "burger",
+    "pizza",
+    "side"
+  ],
+  "items": [
+    {
+      "id": "menu-soir",
+      "category": "burger",
+      "price": 45,
+      "photo": "burger.jpg",
+      "name": {
+        "fr": "Menu du soir",
+        "en": "Evening meal",
+        "ar": "وجبة المساء"
+      },
+      "info": {
+        "fr": "Burger, frites et boisson",
+        "en": "Burger, fries and a drink",
+        "ar": "برغر وبطاطس ومشروب"
+      }
+    },
+    {
+      "id": "chicken",
+      "category": "sandwich",
+      "price": 28,
+      "photo": "sandwich-1.jpg",
+      "name": {
+        "fr": "Poulet grillé",
+        "en": "Grilled chicken",
+        "ar": "دجاج مشوي"
+      },
+      "info": {
+        "fr": "Cornichons et sauce maison",
+        "en": "Pickles and house sauce",
+        "ar": "مخلل وصلصة الدار"
+      }
+    },
+    {
+      "id": "beef",
+      "category": "sandwich",
+      "price": 32,
+      "photo": "sandwich-2.jpg",
+      "name": {
+        "fr": "Viande effilochée",
+        "en": "Pulled beef",
+        "ar": "لحم بقري مفتت"
+      },
+      "info": {
+        "fr": "Oignons rouges et herbes",
+        "en": "Red onion and herbs",
+        "ar": "بصل أحمر وأعشاب"
+      }
+    },
+    {
+      "id": "pita",
+      "category": "sandwich",
+      "price": 30,
+      "photo": "sandwich-3.jpg",
+      "name": {
+        "fr": "Pita Lmenzeh",
+        "en": "Lmenzeh pita",
+        "ar": "خبز المنزه"
+      },
+      "info": {
+        "fr": "La spécialité de la maison",
+        "en": "The house speciality",
+        "ar": "اختصاص الدار"
+      }
+    },
+    {
+      "id": "cheeseburger",
+      "category": "burger",
+      "price": 30,
+      "photo": "burger.jpg",
+      "name": {
+        "fr": "Cheeseburger",
+        "en": "Cheeseburger",
+        "ar": "تشيز برغر"
+      },
+      "info": {
+        "fr": "Bœuf, fromage, salade",
+        "en": "Beef, cheese, salad",
+        "ar": "لحم بقري وجبن وخس"
+      }
+    },
+    {
+      "id": "double",
+      "category": "burger",
+      "price": 42,
+      "photo": "double.jpg",
+      "name": {
+        "fr": "Double cheese",
+        "en": "Double cheese",
+        "ar": "دوبل تشيز"
+      },
+      "info": {
+        "fr": "Deux steaks, deux fromages",
+        "en": "Two patties, two cheeses",
+        "ar": "قطعتا لحم وجبنان"
+      }
+    },
+    {
+      "id": "margherita",
+      "category": "pizza",
+      "price": 35,
+      "photo": "margherita.jpg",
+      "name": {
+        "fr": "Pizza margherita",
+        "en": "Margherita pizza",
+        "ar": "بيتزا مارغريتا"
+      },
+      "info": {
+        "fr": "Tomate, mozzarella, basilic",
+        "en": "Tomato, mozzarella, basil",
+        "ar": "طماطم وموزاريلا وحبق"
+      }
+    },
+    {
+      "id": "cheese",
+      "category": "pizza",
+      "price": 40,
+      "photo": "pizza-cheese.jpg",
+      "name": {
+        "fr": "Pizza fromage",
+        "en": "Cheese pizza",
+        "ar": "بيتزا بالجبن"
+      },
+      "info": {
+        "fr": "Beaucoup de fromage",
+        "en": "Lots of cheese",
+        "ar": "جبن وفير"
+      }
+    },
+    {
+      "id": "pizza-chicken",
+      "category": "pizza",
+      "price": 48,
+      "photo": "pizza-chicken.jpg",
+      "name": {
+        "fr": "Pizza poulet",
+        "en": "Chicken pizza",
+        "ar": "بيتزا بالدجاج"
+      },
+      "info": {
+        "fr": "Poulet, oignons, ananas",
+        "en": "Chicken, onion, pineapple",
+        "ar": "دجاج وبصل وأناناس"
+      }
+    },
+    {
+      "id": "fries",
+      "category": "side",
+      "price": 12,
+      "photo": "fries.jpg",
+      "name": {
+        "fr": "Frites",
+        "en": "Fries",
+        "ar": "بطاطس مقلية"
+      },
+      "info": {
+        "fr": "Grande portion",
+        "en": "Large portion",
+        "ar": "حصة كبيرة"
+      }
+    },
+    {
+      "id": "juice",
+      "category": "side",
+      "price": 12,
+      "photo": "juice.jpg",
+      "name": {
+        "fr": "Jus d’orange",
+        "en": "Orange juice",
+        "ar": "عصير البرتقال"
+      },
+      "info": {
+        "fr": "Pressé à la commande",
+        "en": "Squeezed to order",
+        "ar": "معصور عند الطلب"
+      }
+    }
+  ],
+  "tacos": {
+    "photo": "tacos.jpg",
+    "maxSauces": 2,
+    "sizes": [
+      {
+        "id": "M",
+        "price": 28,
+        "meats": 1
+      },
+      {
+        "id": "L",
+        "price": 38,
+        "meats": 2
+      },
+      {
+        "id": "XL",
+        "price": 50,
+        "meats": 3
+      }
+    ],
+    "meats": [
+      {
+        "id": "chicken",
+        "name": {
+          "fr": "Poulet",
+          "en": "Chicken",
+          "ar": "دجاج"
+        }
+      },
+      {
+        "id": "kefta",
+        "name": {
+          "fr": "Kefta",
+          "en": "Kefta",
+          "ar": "كفتة"
+        }
+      },
+      {
+        "id": "nuggets",
+        "name": {
+          "fr": "Nuggets",
+          "en": "Nuggets",
+          "ar": "ناغتس"
+        }
+      },
+      {
+        "id": "cordon",
+        "name": {
+          "fr": "Cordon bleu",
+          "en": "Cordon bleu",
+          "ar": "كوردون بلو"
+        }
+      }
+    ],
+    "sauces": [
+      {
+        "id": "algerian",
+        "name": {
+          "fr": "Algérienne",
+          "en": "Algerian",
+          "ar": "جزائرية"
+        }
+      },
+      {
+        "id": "white",
+        "name": {
+          "fr": "Blanche",
+          "en": "White",
+          "ar": "بيضاء"
+        }
+      },
+      {
+        "id": "harissa",
+        "name": {
+          "fr": "Harissa",
+          "en": "Harissa",
+          "ar": "هريسة"
+        }
+      },
+      {
+        "id": "bbq",
+        "name": {
+          "fr": "Barbecue",
+          "en": "Barbecue",
+          "ar": "باربكيو"
+        }
+      }
+    ],
+    "extras": [
+      {
+        "id": "cheese",
+        "price": 5,
+        "name": {
+          "fr": "Fromage",
+          "en": "Cheese",
+          "ar": "جبن"
+        }
+      },
+      {
+        "id": "egg",
+        "price": 4,
+        "name": {
+          "fr": "Œuf",
+          "en": "Egg",
+          "ar": "بيض"
+        }
+      },
+      {
+        "id": "drink",
+        "price": 8,
+        "name": {
+          "fr": "Boisson",
+          "en": "Drink",
+          "ar": "مشروب"
+        }
+      }
+    ]
+  },
+  "colorsLight": {
+    "bg": "#f1f4fc",
+    "ink": "#101c40",
+    "muted": "#4a5578",
+    "card": "#ffffff",
+    "accent": "#ffab1f",
+    "accentInk": "#1f1200",
+    "price": "#8a4b00",
+    "open": "#08704f",
+    "closed": "#b3261e",
+    "c1": "#ad6100",
+    "c2": "#007f63",
+    "c3": "#6a4fd0",
+    "c4": "#c93a72",
+    "onFill": "#ffffff",
+    "banner": "#2f4bb0",
+    "bannerEnd": "#4a67cc",
+    "bannerInk": "#ffffff"
+  }
+}
