@@ -1,15 +1,15 @@
 {
-  "name": "snack-lmenzeh",
+  "name": "smart-restaurant",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "test": "node --test",
     "build": "vite build",
-    "db": "wrangler d1 execute snack-lmenzeh --local --file=schema.sql",
+    "db": "wrangler d1 execute smart-restaurant --local --file=schema.sql",
     "start": "npm run build && npm run db && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
-    "sample": "node sample-data.mjs && wrangler d1 execute snack-lmenzeh --local --file=sample.sql"
+    "sample": "node sample-data.mjs && wrangler d1 execute smart-restaurant --local --file=sample.sql"
   },
   "dependencies": {
     "@fontsource-variable/rubik": "^5.3.1",

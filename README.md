@@ -86,8 +86,8 @@ npm test
 With a free Cloudflare account:
 
 1. `npx wrangler login`
-2. `npx wrangler d1 create snack-lmenzeh`, then copy the printed id into `wrangler.jsonc`.
-3. `npx wrangler d1 execute snack-lmenzeh --remote --file=schema.sql`
+2. `npx wrangler d1 create smart-restaurant`, then copy the printed id into `wrangler.jsonc`.
+3. `npx wrangler d1 execute smart-restaurant --remote --file=schema.sql`
 4. `npx wrangler secret put STAFF_KEY`, then `npx wrangler secret put OWNER_KEY`, with different long passwords.
 5. `npm run deploy`
 
