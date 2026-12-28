@@ -9,6 +9,7 @@ import NoteSheet from './NoteSheet.jsx'
 import Staff from './Staff.jsx'
 import Tacos from './Tacos.jsx'
 import Track from './Track.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const languages = { fr: 'Français', en: 'English', ar: 'العربية' }
 const asset = (path) => `${import.meta.env.BASE_URL}${path}`
@@ -166,7 +167,7 @@ export default function App() {
         <p><a href={`tel:${config.phone.replaceAll(' ', '')}`}>{t.call} <bdi dir="ltr">{config.phone}</bdi></a></p>
         <p><button className="contact-us" onClick={() => writeNote(null)}>{t.contactUs}</button></p>
         <p><a href="#staff">{t.owner}</a></p>
-      </footer>
+      <MadeBy lang={lang} /></footer>
 
       <p className="sr-only" role="status">{message}</p>
       {count > 0 && (

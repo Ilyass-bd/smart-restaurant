@@ -1,0 +1,3 @@
+/* The "site like this one" line. Its switch is `credit` in site.config.json. */
+.made.made { display: block; flex-basis: 100%; grid-column: 1 / -1; order: 9; width: 100%; margin: .75rem 0 0; padding: .75rem 1rem 0; border-block-start: 1px solid color-mix(in srgb, currentColor 25%, transparent); text-align: center; font-size: .8125rem; }
+.made.made a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-inline-start: .5rem; padding: 0; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; }
