@@ -35,6 +35,7 @@ export default function Staff({ lang, t, header, brand, languageSwitch, theme, s
     try {
       const response = await request('staff/orders')
       if (response.status === 401) { setKey(''); setProblem('wrongPassword'); return }
+      if (response.status === 429) { setKey(''); setProblem('lockedOut'); return }
       if (!response.ok) throw new Error()
       setOrders(await response.json())
       setProblem('')

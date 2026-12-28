@@ -39,3 +39,7 @@ CREATE TABLE IF NOT EXISTS leaves (
   status TEXT NOT NULL,
   created_at INTEGER NOT NULL
 );
+
+-- Wrong passwords of the last ten minutes (see worker/guard.js).
+CREATE TABLE IF NOT EXISTS login_fails (id INTEGER PRIMARY KEY AUTOINCREMENT, who TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS login_fails_who ON login_fails (who);
